@@ -1,0 +1,14 @@
+# Fallback template: this repository snapshot does not include PointNet++ runtime module.
+# Keep same trainer; swap model implementation once PointNet++ becomes available.
+model:
+  num_classes: 6
+  in_channels: 3
+  use_geometry_features: false
+  use_hga: false
+  use_boundary_head: false
+  boundary_loss_weight: 0.0
+dataset:
+  train: {data_root: data/bucket_sim, split: train, num_points: 4096, normalize: true, use_geometry_features: false, use_boundary: false}
+  val: {data_root: data/bucket_sim, split: val, num_points: 4096, normalize: true, use_geometry_features: false, use_boundary: false}
+  test: {data_root: data/bucket_sim, split: test, num_points: 4096, normalize: true, use_geometry_features: false, use_boundary: false}
+training: {batch_size: 8, lr: 0.001, epochs: 3}

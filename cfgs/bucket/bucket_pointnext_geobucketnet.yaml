@@ -1,0 +1,15 @@
+model:
+  num_classes: 6
+  in_channels: 6
+  use_geometry_features: true
+  use_hga: true
+  use_boundary_head: true
+  boundary_loss_weight: 0.5
+dataset:
+  train: {data_root: data/bucket_sim, split: train, num_points: 4096, normalize: true, use_geometry_features: true, use_boundary: true}
+  val: {data_root: data/bucket_sim, split: val, num_points: 4096, normalize: true, use_geometry_features: true, use_boundary: true}
+  test: {data_root: data/bucket_sim, split: test, num_points: 4096, normalize: true, use_geometry_features: true, use_boundary: true}
+training:
+  batch_size: 8
+  lr: 0.001
+  epochs: 3
