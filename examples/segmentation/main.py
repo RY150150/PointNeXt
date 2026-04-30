@@ -5,7 +5,7 @@ If more than 1 GPU is provided, will launch multi processing distributed trainin
 if you only wana use 1 GPU, set `CUDA_VISIBLE_DEVICES` accordingly
 """
 import __init__
-import argparse, yaml, os, logging, numpy as np, csv, wandb, glob
+import argparse, yaml, os, logging, numpy as np, csv, wandb, glob, json
 from tqdm import tqdm
 import torch, torch.nn as nn
 from torch import distributed as dist, multiprocessing as mp
@@ -25,6 +25,125 @@ from openpoints.models import build_model_from_cfg
 import warnings
 
 warnings.simplefilter(action='ignore', category=FutureWarning)
+
+
+def _as_float(value):
+    if value is None:
+        return None
+    if hasattr(value, 'item'):
+        return float(value.item())
+    return float(value)
+
+
+def _as_list(values):
+    if values is None:
+        return None
+    if hasattr(values, 'detach'):
+        values = values.detach().cpu().numpy()
+    if hasattr(values, 'tolist'):
+        values = values.tolist()
+    return [_as_float(item) for item in values]
+
+
+def _class_names(cfg, num_values):
+    classes = getattr(cfg, 'classes', None)
+    if classes is None:
+        return [f'class_{idx}' for idx in range(num_values)]
+    if hasattr(classes, 'tolist'):
+        classes = classes.tolist()
+    return [str(item) for item in classes]
+
+
+def metrics_output_dir(cfg):
+    default_dir = os.path.join('output', 'metrics', cfg.task_name, cfg.run_name)
+    return cfg.get('metrics_output_dir', default_dir)
+
+
+def write_metrics_record(
+    cfg,
+    phase,
+    split,
+    epoch,
+    oa,
+    macc,
+    miou,
+    ious,
+    accs=None,
+    loss=None,
+    is_best=False,
+    checkpoint=None,
+):
+    """Write train/val/test metrics into output/ for easier experiment tracking."""
+    if getattr(cfg, 'rank', 0) != 0:
+        return
+    out_dir = metrics_output_dir(cfg)
+    os.makedirs(out_dir, exist_ok=True)
+
+    ious_list = _as_list(ious) or []
+    accs_list = _as_list(accs)
+    class_names = _class_names(cfg, len(ious_list))
+    per_class_iou = {
+        class_names[idx] if idx < len(class_names) else f'class_{idx}': iou
+        for idx, iou in enumerate(ious_list)
+    }
+    record = {
+        'task_name': cfg.task_name,
+        'run_name': cfg.run_name,
+        'mode': cfg.mode,
+        'phase': phase,
+        'split': split,
+        'epoch': int(epoch) if epoch is not None else None,
+        'is_best': bool(is_best),
+        'OA': _as_float(oa),
+        'mACC': _as_float(macc),
+        'mIoU': _as_float(miou),
+        'loss': _as_float(loss) if loss is not None else None,
+        'iou_per_class': per_class_iou,
+        'acc_per_class': {
+            class_names[idx] if idx < len(class_names) else f'class_{idx}': acc
+            for idx, acc in enumerate(accs_list or [])
+        },
+        'checkpoint': checkpoint,
+        'log_path': cfg.log_path,
+        'cfg_path': cfg.cfg_path,
+    }
+
+    csv_path = os.path.join(out_dir, 'metrics_history.csv')
+    write_header = not os.path.exists(csv_path)
+    with open(csv_path, 'a', encoding='UTF8', newline='') as f:
+        writer = csv.DictWriter(
+            f,
+            fieldnames=[
+                'phase', 'split', 'epoch', 'is_best', 'OA', 'mACC', 'mIoU',
+                'loss', 'iou_per_class', 'checkpoint', 'log_path'
+            ],
+        )
+        if write_header:
+            writer.writeheader()
+        writer.writerow({
+            'phase': record['phase'],
+            'split': record['split'],
+            'epoch': record['epoch'],
+            'is_best': record['is_best'],
+            'OA': record['OA'],
+            'mACC': record['mACC'],
+            'mIoU': record['mIoU'],
+            'loss': record['loss'],
+            'iou_per_class': json.dumps(record['iou_per_class'], ensure_ascii=False),
+            'checkpoint': record['checkpoint'],
+            'log_path': record['log_path'],
+        })
+
+    json_name = f"{phase}_metrics.json"
+    if phase == 'val' and split:
+        json_name = f"val_{split}_metrics.json"
+    elif phase == 'test' and split:
+        json_name = f"test_{split}_metrics.json"
+    with open(os.path.join(out_dir, json_name), 'w', encoding='UTF8') as f:
+        json.dump(record, f, indent=2, ensure_ascii=False)
+    if is_best:
+        with open(os.path.join(out_dir, f'best_{phase}_metrics.json'), 'w', encoding='UTF8') as f:
+            json.dump(record, f, indent=2, ensure_ascii=False)
 
 
 def write_to_csv(oa, macc, miou, ious, best_epoch, cfg, write_header=True, area=5):
@@ -57,8 +176,17 @@ def generate_data_list(cfg):
         data_list = get_semantickitti_file_list(os.path.join(cfg.dataset.common.data_root, 'sequences'),
                                                 str(cfg.dataset.test.test_id + 11))[split_no]
     else:
-        raise Exception('dataset not supported yet'.format(args.data_name))
+        raise NotImplementedError(
+            f"Raw test data-list generation is not supported for dataset "
+            f"{cfg.dataset.common.NAME}. Use mode=val with dataset.val.split=test "
+            f"for dataloader-based custom datasets."
+        )
     return data_list
+
+
+def supports_raw_test_data_list(cfg):
+    name = cfg.dataset.common.NAME.lower()
+    return any(dataset_name in name for dataset_name in ['s3dis', 'scannet', 'semantickitti'])
 
 
 def load_data(data_path, cfg):
@@ -174,11 +302,30 @@ def main(gpu, cfg):
         else:
             if cfg.mode == 'val':
                 best_epoch, best_val = load_checkpoint(model, pretrained_path=cfg.pretrained_path)
-                val_miou, val_macc, val_oa, val_ious, val_accs = validate_fn(model, val_loader, cfg, num_votes=1, epoch=epoch)
+                val_miou, val_macc, val_oa, val_ious, val_accs = validate_fn(
+                    model,
+                    val_loader,
+                    cfg,
+                    num_votes=1,
+                    epoch=best_epoch,
+                    total_iter=-1,
+                )
                 with np.printoptions(precision=2, suppress=True):
                     logging.info(
                         f'Best ckpt @E{best_epoch},  val_oa , val_macc, val_miou: {val_oa:.2f} {val_macc:.2f} {val_miou:.2f}, '
                         f'\niou per cls is: {val_ious}')
+                write_metrics_record(
+                    cfg,
+                    phase='val',
+                    split=cfg.dataset.val.split,
+                    epoch=best_epoch,
+                    oa=val_oa,
+                    macc=val_macc,
+                    miou=val_miou,
+                    ious=val_ious,
+                    accs=val_accs,
+                    checkpoint=cfg.pretrained_path,
+                )
                 return val_miou
             elif cfg.mode == 'test':
                 best_epoch, best_val = load_checkpoint(model, pretrained_path=cfg.pretrained_path)
@@ -193,6 +340,18 @@ def main(gpu, cfg):
                             f'\niou per cls is: {test_ious}')
                     cfg.csv_path = os.path.join(cfg.run_dir, cfg.run_name + '_test.csv')
                     write_to_csv(test_oa, test_macc, test_miou, test_ious, best_epoch, cfg)
+                    write_metrics_record(
+                        cfg,
+                        phase='test',
+                        split=cfg.dataset.test.split,
+                        epoch=best_epoch,
+                        oa=test_oa,
+                        macc=test_macc,
+                        miou=test_miou,
+                        ious=test_ious,
+                        accs=test_accs,
+                        checkpoint=cfg.pretrained_path,
+                    )
                 return test_miou
 
             elif 'encoder' in cfg.mode:
@@ -244,7 +403,7 @@ def main(gpu, cfg):
             train_loader.sampler.set_epoch(epoch)
         if hasattr(train_loader.dataset, 'epoch'):  # some dataset sets the dataset length as a fixed steps.
             train_loader.dataset.epoch = epoch - 1
-        train_loss, train_miou, train_macc, train_oa, _, _, total_iter = \
+        train_loss, train_miou, train_macc, train_oa, train_ious, train_accs, total_iter = \
             train_one_epoch(model, train_loader, criterion, optimizer, scheduler, scaler, epoch, total_iter, cfg)
 
         is_best = False
@@ -280,6 +439,32 @@ def main(gpu, cfg):
         if cfg.sched_on_epoch:
             scheduler.step(epoch)
         if cfg.rank == 0:
+            write_metrics_record(
+                cfg,
+                phase='train',
+                split=cfg.dataset.train.split,
+                epoch=epoch,
+                oa=train_oa,
+                macc=train_macc,
+                miou=train_miou,
+                ious=train_ious,
+                accs=train_accs,
+                loss=train_loss,
+            )
+            if epoch % cfg.val_freq == 0:
+                write_metrics_record(
+                    cfg,
+                    phase='val',
+                    split=cfg.dataset.val.split,
+                    epoch=epoch,
+                    oa=val_oa,
+                    macc=val_macc,
+                    miou=val_miou,
+                    ious=val_ious,
+                    accs=val_accs,
+                    is_best=is_best,
+                    checkpoint=os.path.join(cfg.ckpt_dir, f'{cfg.run_name}_ckpt_best.pth') if is_best else None,
+                )
             save_checkpoint(cfg, model, epoch, optimizer, scheduler,
                             additioanl_dict={'best_val': best_val},
                             is_best=is_best
@@ -295,6 +480,18 @@ def main(gpu, cfg):
         logging.info(
             f'Best ckpt @E{best_epoch},  val_oa {oa_when_best:.2f}, val_macc {macc_when_best:.2f}, val_miou {best_val:.2f}, '
             f'\niou per cls is: {ious_when_best}')
+    write_metrics_record(
+        cfg,
+        phase='val',
+        split=cfg.dataset.val.split,
+        epoch=best_epoch,
+        oa=oa_when_best,
+        macc=macc_when_best,
+        miou=best_val,
+        ious=ious_when_best,
+        is_best=True,
+        checkpoint=os.path.join(cfg.ckpt_dir, f'{cfg.run_name}_ckpt_best.pth'),
+    )
 
     if cfg.world_size < 2:  # do not support multi gpu testing
         # test
@@ -303,9 +500,15 @@ def main(gpu, cfg):
         if 'sphere' in cfg.dataset.common.NAME.lower():
             # TODO: 
             test_miou, test_macc, test_oa, test_ious, test_accs = validate_sphere(model, val_loader, cfg, epoch=epoch)
-        else:
+        elif supports_raw_test_data_list(cfg):
             data_list = generate_data_list(cfg)
             test_miou, test_macc, test_oa, test_ious, test_accs, _ = test(model, data_list, cfg)
+        else:
+            logging.info(
+                f"Skip final raw test stage for custom dataset {cfg.dataset.common.NAME}. "
+                f"Use mode=val with dataset.val.split=test to evaluate the held-out test split."
+            )
+            return best_val
         with np.printoptions(precision=2, suppress=True):
             logging.info(
                 f'Best ckpt @E{best_epoch},  test_oa {test_oa:.2f}, test_macc {test_macc:.2f}, test_miou {test_miou:.2f}, '
@@ -315,6 +518,18 @@ def main(gpu, cfg):
             writer.add_scalar('test_macc', test_macc, epoch)
             writer.add_scalar('test_oa', test_oa, epoch)
         write_to_csv(test_oa, test_macc, test_miou, test_ious, best_epoch, cfg, write_header=True)
+        write_metrics_record(
+            cfg,
+            phase='test',
+            split=cfg.dataset.test.split,
+            epoch=best_epoch,
+            oa=test_oa,
+            macc=test_macc,
+            miou=test_miou,
+            ious=test_ious,
+            accs=test_accs,
+            checkpoint=os.path.join(cfg.ckpt_dir, f'{cfg.run_name}_ckpt_best.pth'),
+        )
         logging.info(f'save results in {cfg.csv_path}')
         if cfg.use_voting:
             load_checkpoint(model, pretrained_path=os.path.join(cfg.ckpt_dir, f'{cfg.run_name}_ckpt_best.pth'))

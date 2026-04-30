@@ -174,7 +174,14 @@ def main(gpu, cfg):
         else:
             if cfg.mode == 'val':
                 best_epoch, best_val = load_checkpoint(model, pretrained_path=cfg.pretrained_path)
-                val_miou, val_macc, val_oa, val_ious, val_accs = validate_fn(model, val_loader, cfg, num_votes=1, epoch=epoch)
+                val_miou, val_macc, val_oa, val_ious, val_accs = validate_fn(
+                    model,
+                    val_loader,
+                    cfg,
+                    num_votes=1,
+                    epoch=best_epoch,
+                    total_iter=-1,
+                )
                 with np.printoptions(precision=2, suppress=True):
                     logging.info(
                         f'Best ckpt @E{best_epoch},  val_oa , val_macc, val_miou: {val_oa:.2f} {val_macc:.2f} {val_miou:.2f}, '

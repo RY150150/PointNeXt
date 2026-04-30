@@ -1,0 +1,1603 @@
+{
+  "label_map": {
+    "0": "non_bucket",
+    "1": "bucket"
+  },
+  "source": "openpoints/dataset/ZPVehicles/Fence_truck",
+  "bucket_labels": [
+    2
+  ],
+  "feature": "xyz",
+  "samples": [
+    {
+      "sample": "29H9HU",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/29H9HU/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/29H9HU.npz",
+      "num_points": 42695,
+      "num_positive": 30501,
+      "positive_ratio": 0.7143927860405199,
+      "orig_label_counts": {
+        "0": 529,
+        "1": 181,
+        "2": 30501,
+        "3": 11484
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "2P3VNW",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/2P3VNW/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/2P3VNW.npz",
+      "num_points": 103575,
+      "num_positive": 80738,
+      "positive_ratio": 0.7795124306058412,
+      "orig_label_counts": {
+        "0": 1263,
+        "1": 515,
+        "2": 80738,
+        "3": 21059
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "2SLSPB",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/2SLSPB/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/2SLSPB.npz",
+      "num_points": 92142,
+      "num_positive": 68713,
+      "positive_ratio": 0.7457294176379935,
+      "orig_label_counts": {
+        "0": 1605,
+        "1": 370,
+        "2": 68713,
+        "3": 21454
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "2Z3MGU",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/2Z3MGU/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/2Z3MGU.npz",
+      "num_points": 87577,
+      "num_positive": 67806,
+      "positive_ratio": 0.7742443792319902,
+      "orig_label_counts": {
+        "0": 925,
+        "1": 234,
+        "2": 67806,
+        "3": 18612
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "2ZRBQB",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/2ZRBQB/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/2ZRBQB.npz",
+      "num_points": 16935,
+      "num_positive": 11038,
+      "positive_ratio": 0.6517862415116622,
+      "orig_label_counts": {
+        "0": 534,
+        "1": 42,
+        "2": 11038,
+        "3": 5321
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "3AVSNB",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/3AVSNB/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/3AVSNB.npz",
+      "num_points": 49407,
+      "num_positive": 39892,
+      "positive_ratio": 0.8074159532050115,
+      "orig_label_counts": {
+        "0": 593,
+        "1": 69,
+        "2": 39892,
+        "3": 8853
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "3B4CCV",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/3B4CCV/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/3B4CCV.npz",
+      "num_points": 152090,
+      "num_positive": 112978,
+      "positive_ratio": 0.7428364784009468,
+      "orig_label_counts": {
+        "0": 3409,
+        "1": 562,
+        "2": 112978,
+        "3": 35141
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "3ZGNAW",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/3ZGNAW/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/3ZGNAW.npz",
+      "num_points": 190388,
+      "num_positive": 146308,
+      "positive_ratio": 0.7684728029077463,
+      "orig_label_counts": {
+        "0": 3237,
+        "1": 404,
+        "2": 146308,
+        "3": 40439
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "4LNYDW",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/4LNYDW/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/4LNYDW.npz",
+      "num_points": 105624,
+      "num_positive": 84498,
+      "positive_ratio": 0.7999886389456942,
+      "orig_label_counts": {
+        "0": 1183,
+        "1": 290,
+        "2": 84498,
+        "3": 19653
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "5AA5DX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/5AA5DX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/5AA5DX.npz",
+      "num_points": 106107,
+      "num_positive": 80490,
+      "positive_ratio": 0.7585738923916424,
+      "orig_label_counts": {
+        "0": 1135,
+        "1": 336,
+        "2": 80490,
+        "3": 24146
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "5JBBR6",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/5JBBR6/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/5JBBR6.npz",
+      "num_points": 62241,
+      "num_positive": 42184,
+      "positive_ratio": 0.67775260680259,
+      "orig_label_counts": {
+        "0": 1359,
+        "1": 118,
+        "2": 42184,
+        "3": 18580
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "5N2VYG",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/5N2VYG/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/5N2VYG.npz",
+      "num_points": 48756,
+      "num_positive": 39520,
+      "positive_ratio": 0.8105669045861023,
+      "orig_label_counts": {
+        "0": 624,
+        "1": 59,
+        "2": 39520,
+        "3": 8553
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "5PNV7L",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/5PNV7L/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/5PNV7L.npz",
+      "num_points": 169132,
+      "num_positive": 128731,
+      "positive_ratio": 0.7611274034481943,
+      "orig_label_counts": {
+        "0": 3950,
+        "1": 672,
+        "2": 128731,
+        "3": 35779
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "6BPF85",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/6BPF85/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/6BPF85.npz",
+      "num_points": 173721,
+      "num_positive": 139496,
+      "positive_ratio": 0.8029887002722756,
+      "orig_label_counts": {
+        "0": 3017,
+        "1": 680,
+        "2": 139496,
+        "3": 30528
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "7SNUNU",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/7SNUNU/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/7SNUNU.npz",
+      "num_points": 153966,
+      "num_positive": 119818,
+      "positive_ratio": 0.7782107738072042,
+      "orig_label_counts": {
+        "0": 3963,
+        "1": 272,
+        "2": 119818,
+        "3": 29913
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "89FF37",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/89FF37/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/89FF37.npz",
+      "num_points": 99836,
+      "num_positive": 81412,
+      "positive_ratio": 0.8154573500540887,
+      "orig_label_counts": {
+        "0": 1043,
+        "1": 203,
+        "2": 81412,
+        "3": 17178
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "8BPLPF",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/8BPLPF/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/8BPLPF.npz",
+      "num_points": 162755,
+      "num_positive": 137326,
+      "positive_ratio": 0.8437590243003287,
+      "orig_label_counts": {
+        "0": 3759,
+        "1": 239,
+        "2": 137326,
+        "3": 21431
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "8BYVJL",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/8BYVJL/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/8BYVJL.npz",
+      "num_points": 167537,
+      "num_positive": 127625,
+      "positive_ratio": 0.7617720264777332,
+      "orig_label_counts": {
+        "0": 2518,
+        "1": 312,
+        "2": 127625,
+        "3": 37082
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "8DMN5T",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/8DMN5T/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/8DMN5T.npz",
+      "num_points": 37331,
+      "num_positive": 25347,
+      "positive_ratio": 0.6789799362460154,
+      "orig_label_counts": {
+        "0": 779,
+        "1": 51,
+        "2": 25347,
+        "3": 11154
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "8VWSCZ",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/8VWSCZ/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/8VWSCZ.npz",
+      "num_points": 42595,
+      "num_positive": 30683,
+      "positive_ratio": 0.7203427632351215,
+      "orig_label_counts": {
+        "0": 830,
+        "1": 21,
+        "2": 30683,
+        "3": 11061
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "92R5HQ",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/92R5HQ/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/92R5HQ.npz",
+      "num_points": 99434,
+      "num_positive": 78931,
+      "positive_ratio": 0.7938029245529699,
+      "orig_label_counts": {
+        "0": 1060,
+        "1": 244,
+        "2": 78931,
+        "3": 19199
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "939GTK",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/939GTK/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/939GTK.npz",
+      "num_points": 98481,
+      "num_positive": 72891,
+      "positive_ratio": 0.7401529228988333,
+      "orig_label_counts": {
+        "0": 1491,
+        "1": 222,
+        "2": 72891,
+        "3": 23877
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "ABL9ZY",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/ABL9ZY/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/ABL9ZY.npz",
+      "num_points": 95454,
+      "num_positive": 70324,
+      "positive_ratio": 0.7367318289437844,
+      "orig_label_counts": {
+        "0": 1142,
+        "1": 381,
+        "2": 70324,
+        "3": 23607
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "ASM7TX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/ASM7TX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/ASM7TX.npz",
+      "num_points": 41936,
+      "num_positive": 29617,
+      "positive_ratio": 0.7062428462418924,
+      "orig_label_counts": {
+        "0": 695,
+        "1": 98,
+        "2": 29617,
+        "3": 11526
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "B5SZCF",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/B5SZCF/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/B5SZCF.npz",
+      "num_points": 129112,
+      "num_positive": 97186,
+      "positive_ratio": 0.7527263151372452,
+      "orig_label_counts": {
+        "0": 3518,
+        "1": 404,
+        "2": 97186,
+        "3": 28004
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "B7MGR5",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/B7MGR5/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/B7MGR5.npz",
+      "num_points": 202976,
+      "num_positive": 164383,
+      "positive_ratio": 0.8098642204004415,
+      "orig_label_counts": {
+        "0": 4633,
+        "1": 412,
+        "2": 164383,
+        "3": 33548
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "BKYURS",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/BKYURS/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/BKYURS.npz",
+      "num_points": 53175,
+      "num_positive": 40757,
+      "positive_ratio": 0.7664692054536907,
+      "orig_label_counts": {
+        "0": 1009,
+        "1": 177,
+        "2": 40757,
+        "3": 11232
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "BTWJHD",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/BTWJHD/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/BTWJHD.npz",
+      "num_points": 143332,
+      "num_positive": 114117,
+      "positive_ratio": 0.7961725225350933,
+      "orig_label_counts": {
+        "0": 2437,
+        "1": 210,
+        "2": 114117,
+        "3": 26568
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "BWYXUB",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/BWYXUB/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/BWYXUB.npz",
+      "num_points": 61791,
+      "num_positive": 48255,
+      "positive_ratio": 0.780938971694907,
+      "orig_label_counts": {
+        "0": 972,
+        "1": 67,
+        "2": 48255,
+        "3": 12497
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "BYCKQW",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/BYCKQW/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/BYCKQW.npz",
+      "num_points": 91267,
+      "num_positive": 62198,
+      "positive_ratio": 0.6814949543646663,
+      "orig_label_counts": {
+        "0": 1517,
+        "1": 490,
+        "2": 62198,
+        "3": 27062
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "BZH6VJ",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/BZH6VJ/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/BZH6VJ.npz",
+      "num_points": 131308,
+      "num_positive": 104543,
+      "positive_ratio": 0.7961662655740701,
+      "orig_label_counts": {
+        "0": 971,
+        "1": 512,
+        "2": 104543,
+        "3": 25282
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "CQZPZP",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/CQZPZP/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/CQZPZP.npz",
+      "num_points": 167404,
+      "num_positive": 128239,
+      "positive_ratio": 0.7660450168454757,
+      "orig_label_counts": {
+        "0": 3523,
+        "1": 628,
+        "2": 128239,
+        "3": 35014
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "CRPN5N",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/CRPN5N/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/CRPN5N.npz",
+      "num_points": 61679,
+      "num_positive": 48077,
+      "positive_ratio": 0.779471132800467,
+      "orig_label_counts": {
+        "0": 940,
+        "1": 114,
+        "2": 48077,
+        "3": 12548
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "DL8G9D",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/DL8G9D/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/DL8G9D.npz",
+      "num_points": 158531,
+      "num_positive": 131025,
+      "positive_ratio": 0.826494502652478,
+      "orig_label_counts": {
+        "0": 2639,
+        "1": 333,
+        "2": 131025,
+        "3": 24534
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "DTNEBH",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/DTNEBH/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/DTNEBH.npz",
+      "num_points": 129609,
+      "num_positive": 98801,
+      "positive_ratio": 0.7623004575299555,
+      "orig_label_counts": {
+        "0": 1249,
+        "1": 370,
+        "2": 98801,
+        "3": 29189
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "DUJRBM",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/DUJRBM/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/DUJRBM.npz",
+      "num_points": 104094,
+      "num_positive": 79340,
+      "positive_ratio": 0.7621957077257094,
+      "orig_label_counts": {
+        "0": 1915,
+        "1": 354,
+        "2": 79340,
+        "3": 22485
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "DY3UTR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/DY3UTR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/DY3UTR.npz",
+      "num_points": 61664,
+      "num_positive": 46594,
+      "positive_ratio": 0.75561105345096,
+      "orig_label_counts": {
+        "0": 901,
+        "1": 113,
+        "2": 46594,
+        "3": 14056
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "ECTS2K",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/ECTS2K/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/ECTS2K.npz",
+      "num_points": 120471,
+      "num_positive": 96332,
+      "positive_ratio": 0.7996281262710527,
+      "orig_label_counts": {
+        "0": 1645,
+        "1": 422,
+        "2": 96332,
+        "3": 22072
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "EJSQWR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/EJSQWR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/EJSQWR.npz",
+      "num_points": 144069,
+      "num_positive": 110629,
+      "positive_ratio": 0.7678889976330786,
+      "orig_label_counts": {
+        "0": 3283,
+        "1": 512,
+        "2": 110629,
+        "3": 29645
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "EZGUHX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/EZGUHX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/EZGUHX.npz",
+      "num_points": 85072,
+      "num_positive": 67773,
+      "positive_ratio": 0.796654598457777,
+      "orig_label_counts": {
+        "0": 586,
+        "1": 273,
+        "2": 67773,
+        "3": 16440
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "EZMTLR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/EZMTLR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/EZMTLR.npz",
+      "num_points": 36515,
+      "num_positive": 25329,
+      "positive_ratio": 0.6936601396686294,
+      "orig_label_counts": {
+        "0": 960,
+        "1": 97,
+        "2": 25329,
+        "3": 10129
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "FSRFJ7",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/FSRFJ7/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/FSRFJ7.npz",
+      "num_points": 93730,
+      "num_positive": 71764,
+      "positive_ratio": 0.765646004480956,
+      "orig_label_counts": {
+        "0": 1143,
+        "1": 192,
+        "2": 71764,
+        "3": 20631
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "FUQUWE",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/FUQUWE/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/FUQUWE.npz",
+      "num_points": 71373,
+      "num_positive": 57011,
+      "positive_ratio": 0.7987754472979979,
+      "orig_label_counts": {
+        "0": 790,
+        "1": 133,
+        "2": 57011,
+        "3": 13439
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "HFHY79",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/HFHY79/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/HFHY79.npz",
+      "num_points": 89779,
+      "num_positive": 65609,
+      "positive_ratio": 0.7307833680482073,
+      "orig_label_counts": {
+        "0": 1273,
+        "1": 290,
+        "2": 65609,
+        "3": 22607
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "J45GW7",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/J45GW7/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/J45GW7.npz",
+      "num_points": 83545,
+      "num_positive": 64945,
+      "positive_ratio": 0.7773654916512059,
+      "orig_label_counts": {
+        "0": 981,
+        "1": 204,
+        "2": 64945,
+        "3": 17415
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "J79VLB",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/J79VLB/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/J79VLB.npz",
+      "num_points": 90265,
+      "num_positive": 64960,
+      "positive_ratio": 0.7196587824738271,
+      "orig_label_counts": {
+        "0": 1174,
+        "1": 363,
+        "2": 64960,
+        "3": 23768
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "JF89HT",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/JF89HT/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/JF89HT.npz",
+      "num_points": 52061,
+      "num_positive": 29333,
+      "positive_ratio": 0.5634352010141949,
+      "orig_label_counts": {
+        "0": 1242,
+        "1": 74,
+        "2": 29333,
+        "3": 21412
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "JGLM92",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/JGLM92/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/JGLM92.npz",
+      "num_points": 144422,
+      "num_positive": 109609,
+      "positive_ratio": 0.7589494675326474,
+      "orig_label_counts": {
+        "0": 3081,
+        "1": 424,
+        "2": 109609,
+        "3": 31308
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "JYEF3X",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/JYEF3X/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/JYEF3X.npz",
+      "num_points": 116962,
+      "num_positive": 91466,
+      "positive_ratio": 0.7820146714317471,
+      "orig_label_counts": {
+        "0": 2273,
+        "1": 402,
+        "2": 91466,
+        "3": 22821
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "K7987G",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/K7987G/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/K7987G.npz",
+      "num_points": 111612,
+      "num_positive": 82648,
+      "positive_ratio": 0.7404938537074867,
+      "orig_label_counts": {
+        "0": 1397,
+        "1": 435,
+        "2": 82648,
+        "3": 27132
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "KGDYG7",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/KGDYG7/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/KGDYG7.npz",
+      "num_points": 57398,
+      "num_positive": 46304,
+      "positive_ratio": 0.8067180041116415,
+      "orig_label_counts": {
+        "0": 634,
+        "1": 37,
+        "2": 46304,
+        "3": 10423
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "KK4S5E",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/KK4S5E/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/KK4S5E.npz",
+      "num_points": 61117,
+      "num_positive": 46712,
+      "positive_ratio": 0.7643045306543188,
+      "orig_label_counts": {
+        "0": 1117,
+        "1": 203,
+        "2": 46712,
+        "3": 13085
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "KLBUP3",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/KLBUP3/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/KLBUP3.npz",
+      "num_points": 156413,
+      "num_positive": 125357,
+      "positive_ratio": 0.8014487286862345,
+      "orig_label_counts": {
+        "0": 3631,
+        "1": 306,
+        "2": 125357,
+        "3": 27119
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "KMVMFJ",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/KMVMFJ/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/KMVMFJ.npz",
+      "num_points": 37606,
+      "num_positive": 24427,
+      "positive_ratio": 0.6495506036270808,
+      "orig_label_counts": {
+        "0": 688,
+        "1": 61,
+        "2": 24427,
+        "3": 12430
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "KQRXSA",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/KQRXSA/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/KQRXSA.npz",
+      "num_points": 113718,
+      "num_positive": 91317,
+      "positive_ratio": 0.8030127156650663,
+      "orig_label_counts": {
+        "0": 1260,
+        "1": 277,
+        "2": 91317,
+        "3": 20864
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "L4B9R5",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/L4B9R5/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/L4B9R5.npz",
+      "num_points": 60016,
+      "num_positive": 43969,
+      "positive_ratio": 0.7326213009864037,
+      "orig_label_counts": {
+        "0": 1308,
+        "1": 47,
+        "2": 43969,
+        "3": 14692
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "LB5BUG",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/LB5BUG/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/LB5BUG.npz",
+      "num_points": 61715,
+      "num_positive": 49552,
+      "positive_ratio": 0.8029166329093413,
+      "orig_label_counts": {
+        "0": 671,
+        "1": 162,
+        "2": 49552,
+        "3": 11330
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "LR8XG4",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/LR8XG4/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/LR8XG4.npz",
+      "num_points": 83730,
+      "num_positive": 55710,
+      "positive_ratio": 0.6653529201003224,
+      "orig_label_counts": {
+        "0": 972,
+        "1": 443,
+        "2": 55710,
+        "3": 26605
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "LSGDVR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/LSGDVR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/LSGDVR.npz",
+      "num_points": 28517,
+      "num_positive": 15561,
+      "positive_ratio": 0.5456745099414384,
+      "orig_label_counts": {
+        "0": 579,
+        "1": 32,
+        "2": 15561,
+        "3": 12345
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "M73598",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/M73598/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/M73598.npz",
+      "num_points": 132973,
+      "num_positive": 106538,
+      "positive_ratio": 0.8012002436584871,
+      "orig_label_counts": {
+        "0": 1455,
+        "1": 384,
+        "2": 106538,
+        "3": 24596
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "MC7TE8",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/MC7TE8/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/MC7TE8.npz",
+      "num_points": 108762,
+      "num_positive": 83128,
+      "positive_ratio": 0.7643110645262132,
+      "orig_label_counts": {
+        "0": 1196,
+        "1": 364,
+        "2": 83128,
+        "3": 24074
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "MKSXSR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/MKSXSR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/MKSXSR.npz",
+      "num_points": 45891,
+      "num_positive": 36056,
+      "positive_ratio": 0.7856878254995533,
+      "orig_label_counts": {
+        "0": 410,
+        "1": 95,
+        "2": 36056,
+        "3": 9330
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "MV726W",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/MV726W/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/MV726W.npz",
+      "num_points": 81648,
+      "num_positive": 67174,
+      "positive_ratio": 0.822726827356457,
+      "orig_label_counts": {
+        "0": 1143,
+        "1": 186,
+        "2": 67174,
+        "3": 13145
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "MWEYLX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/MWEYLX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/MWEYLX.npz",
+      "num_points": 141988,
+      "num_positive": 120347,
+      "positive_ratio": 0.8475857114685748,
+      "orig_label_counts": {
+        "0": 2247,
+        "1": 239,
+        "2": 120347,
+        "3": 19155
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "MZN5KS",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/MZN5KS/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/MZN5KS.npz",
+      "num_points": 29949,
+      "num_positive": 22528,
+      "positive_ratio": 0.7522120938929514,
+      "orig_label_counts": {
+        "0": 647,
+        "1": 26,
+        "2": 22528,
+        "3": 6748
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "N6SFJ8",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/N6SFJ8/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/N6SFJ8.npz",
+      "num_points": 158688,
+      "num_positive": 129255,
+      "positive_ratio": 0.8145228372655777,
+      "orig_label_counts": {
+        "0": 2784,
+        "1": 518,
+        "2": 129255,
+        "3": 26131
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "NADGVX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/NADGVX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/NADGVX.npz",
+      "num_points": 45578,
+      "num_positive": 33005,
+      "positive_ratio": 0.7241432269954803,
+      "orig_label_counts": {
+        "0": 860,
+        "1": 217,
+        "2": 33005,
+        "3": 11496
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "NNXSKR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/NNXSKR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/NNXSKR.npz",
+      "num_points": 82493,
+      "num_positive": 68462,
+      "positive_ratio": 0.829912841089547,
+      "orig_label_counts": {
+        "0": 1368,
+        "1": 95,
+        "2": 68462,
+        "3": 12568
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "NZRNLR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/NZRNLR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/NZRNLR.npz",
+      "num_points": 73761,
+      "num_positive": 61577,
+      "positive_ratio": 0.8348178576754653,
+      "orig_label_counts": {
+        "0": 1090,
+        "1": 165,
+        "2": 61577,
+        "3": 10929
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "P4A4BH",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/P4A4BH/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/P4A4BH.npz",
+      "num_points": 139965,
+      "num_positive": 113689,
+      "positive_ratio": 0.8122673525524238,
+      "orig_label_counts": {
+        "0": 2476,
+        "1": 301,
+        "2": 113689,
+        "3": 23499
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "P5LEZ2",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/P5LEZ2/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/P5LEZ2.npz",
+      "num_points": 135838,
+      "num_positive": 112559,
+      "positive_ratio": 0.8286267465657622,
+      "orig_label_counts": {
+        "0": 2277,
+        "1": 205,
+        "2": 112559,
+        "3": 20797
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "PMWEQS",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/PMWEQS/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/PMWEQS.npz",
+      "num_points": 161535,
+      "num_positive": 117179,
+      "positive_ratio": 0.7254093540099669,
+      "orig_label_counts": {
+        "0": 2744,
+        "1": 352,
+        "2": 117179,
+        "3": 41260
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "QEKDLR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/QEKDLR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/QEKDLR.npz",
+      "num_points": 82389,
+      "num_positive": 67337,
+      "positive_ratio": 0.8173057082863003,
+      "orig_label_counts": {
+        "0": 1089,
+        "1": 75,
+        "2": 67337,
+        "3": 13888
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "QERQMP",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/QERQMP/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/QERQMP.npz",
+      "num_points": 98433,
+      "num_positive": 78017,
+      "positive_ratio": 0.7925898834740381,
+      "orig_label_counts": {
+        "0": 1761,
+        "1": 314,
+        "2": 78017,
+        "3": 18341
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "QM6CZR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/QM6CZR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/QM6CZR.npz",
+      "num_points": 131811,
+      "num_positive": 96521,
+      "positive_ratio": 0.7322681718521216,
+      "orig_label_counts": {
+        "0": 1275,
+        "1": 517,
+        "2": 96521,
+        "3": 33498
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "QPC3NF",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/QPC3NF/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/QPC3NF.npz",
+      "num_points": 122070,
+      "num_positive": 100790,
+      "positive_ratio": 0.8256737937249119,
+      "orig_label_counts": {
+        "0": 2182,
+        "1": 270,
+        "2": 100790,
+        "3": 18828
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "R4TEUV",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/R4TEUV/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/R4TEUV.npz",
+      "num_points": 165481,
+      "num_positive": 127568,
+      "positive_ratio": 0.770892126588551,
+      "orig_label_counts": {
+        "0": 3947,
+        "1": 483,
+        "2": 127568,
+        "3": 33483
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "S9LUNX",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/S9LUNX/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/S9LUNX.npz",
+      "num_points": 110311,
+      "num_positive": 82763,
+      "positive_ratio": 0.7502696920524698,
+      "orig_label_counts": {
+        "0": 1570,
+        "1": 442,
+        "2": 82763,
+        "3": 25536
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "SELKGH",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/SELKGH/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/SELKGH.npz",
+      "num_points": 61125,
+      "num_positive": 49302,
+      "positive_ratio": 0.8065766871165644,
+      "orig_label_counts": {
+        "0": 988,
+        "1": 140,
+        "2": 49302,
+        "3": 10695
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "SGX3Y4",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/SGX3Y4/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/SGX3Y4.npz",
+      "num_points": 176224,
+      "num_positive": 137698,
+      "positive_ratio": 0.7813805157072816,
+      "orig_label_counts": {
+        "0": 4223,
+        "1": 540,
+        "2": 137698,
+        "3": 33763
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "SNQMXC",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/SNQMXC/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/SNQMXC.npz",
+      "num_points": 128047,
+      "num_positive": 81783,
+      "positive_ratio": 0.6386951666185072,
+      "orig_label_counts": {
+        "0": 2359,
+        "1": 448,
+        "2": 81783,
+        "3": 43457
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "SV2MCC",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/SV2MCC/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/SV2MCC.npz",
+      "num_points": 48408,
+      "num_positive": 35792,
+      "positive_ratio": 0.7393819203437448,
+      "orig_label_counts": {
+        "0": 1097,
+        "1": 69,
+        "2": 35792,
+        "3": 11450
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "TQNVJD",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/TQNVJD/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/TQNVJD.npz",
+      "num_points": 58504,
+      "num_positive": 40593,
+      "positive_ratio": 0.6938499931628607,
+      "orig_label_counts": {
+        "0": 1399,
+        "1": 246,
+        "2": 40593,
+        "3": 16266
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "TUCTER",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/TUCTER/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/TUCTER.npz",
+      "num_points": 132502,
+      "num_positive": 103471,
+      "positive_ratio": 0.7809014203559191,
+      "orig_label_counts": {
+        "0": 3349,
+        "1": 225,
+        "2": 103471,
+        "3": 25457
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "U23ADE",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/U23ADE/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/U23ADE.npz",
+      "num_points": 109663,
+      "num_positive": 88793,
+      "positive_ratio": 0.8096896856733812,
+      "orig_label_counts": {
+        "0": 3409,
+        "1": 242,
+        "2": 88793,
+        "3": 17219
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "U5KEUF",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/U5KEUF/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/U5KEUF.npz",
+      "num_points": 102125,
+      "num_positive": 80410,
+      "positive_ratio": 0.7873684210526316,
+      "orig_label_counts": {
+        "0": 2445,
+        "1": 315,
+        "2": 80410,
+        "3": 18955
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "U7YP6X",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/U7YP6X/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/U7YP6X.npz",
+      "num_points": 153482,
+      "num_positive": 115522,
+      "positive_ratio": 0.7526745807325941,
+      "orig_label_counts": {
+        "0": 3204,
+        "1": 566,
+        "2": 115522,
+        "3": 34190
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "V38TP6",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/V38TP6/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/V38TP6.npz",
+      "num_points": 147640,
+      "num_positive": 116183,
+      "positive_ratio": 0.7869344351124357,
+      "orig_label_counts": {
+        "0": 3389,
+        "1": 469,
+        "2": 116183,
+        "3": 27599
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "VAHMG5",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/VAHMG5/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/VAHMG5.npz",
+      "num_points": 24224,
+      "num_positive": 11785,
+      "positive_ratio": 0.48650099075297226,
+      "orig_label_counts": {
+        "0": 696,
+        "1": 64,
+        "2": 11785,
+        "3": 11679
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "VBJ2YE",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/VBJ2YE/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/VBJ2YE.npz",
+      "num_points": 54969,
+      "num_positive": 43844,
+      "positive_ratio": 0.797613200167367,
+      "orig_label_counts": {
+        "0": 1006,
+        "1": 104,
+        "2": 43844,
+        "3": 10015
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "VDGBQV",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/VDGBQV/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/VDGBQV.npz",
+      "num_points": 78633,
+      "num_positive": 59069,
+      "positive_ratio": 0.7511986061831547,
+      "orig_label_counts": {
+        "0": 879,
+        "1": 304,
+        "2": 59069,
+        "3": 18381
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "VJ7Y6Q",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/VJ7Y6Q/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/VJ7Y6Q.npz",
+      "num_points": 23349,
+      "num_positive": 10205,
+      "positive_ratio": 0.4370636858109555,
+      "orig_label_counts": {
+        "0": 566,
+        "1": 61,
+        "2": 10205,
+        "3": 12517
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "VT3Z6R",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/VT3Z6R/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/VT3Z6R.npz",
+      "num_points": 46717,
+      "num_positive": 35401,
+      "positive_ratio": 0.7577755420938844,
+      "orig_label_counts": {
+        "0": 778,
+        "1": 182,
+        "2": 35401,
+        "3": 10356
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "W4KVBR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/W4KVBR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/W4KVBR.npz",
+      "num_points": 45452,
+      "num_positive": 30107,
+      "positive_ratio": 0.6623910939012585,
+      "orig_label_counts": {
+        "0": 792,
+        "1": 258,
+        "2": 30107,
+        "3": 14295
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "WLB8PR",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/WLB8PR/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/WLB8PR.npz",
+      "num_points": 56818,
+      "num_positive": 45038,
+      "positive_ratio": 0.7926713365482769,
+      "orig_label_counts": {
+        "0": 581,
+        "1": 146,
+        "2": 45038,
+        "3": 11053
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "WYVZWZ",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/WYVZWZ/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/WYVZWZ.npz",
+      "num_points": 107057,
+      "num_positive": 81146,
+      "positive_ratio": 0.7579700533360733,
+      "orig_label_counts": {
+        "0": 1182,
+        "1": 398,
+        "2": 81146,
+        "3": 24331
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "XC647K",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/XC647K/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/XC647K.npz",
+      "num_points": 59949,
+      "num_positive": 43160,
+      "positive_ratio": 0.7199452868271364,
+      "orig_label_counts": {
+        "0": 755,
+        "1": 99,
+        "2": 43160,
+        "3": 15935
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "XTTG56",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/XTTG56/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/XTTG56.npz",
+      "num_points": 164184,
+      "num_positive": 119453,
+      "positive_ratio": 0.7275556692491351,
+      "orig_label_counts": {
+        "0": 4577,
+        "1": 730,
+        "2": 119453,
+        "3": 39424
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "Y4WZTF",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/Y4WZTF/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/Y4WZTF.npz",
+      "num_points": 14038,
+      "num_positive": 8357,
+      "positive_ratio": 0.5953127226100584,
+      "orig_label_counts": {
+        "0": 343,
+        "1": 20,
+        "2": 8357,
+        "3": 5318
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "YGMLDL",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/YGMLDL/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/YGMLDL.npz",
+      "num_points": 75004,
+      "num_positive": 57119,
+      "positive_ratio": 0.7615460508772866,
+      "orig_label_counts": {
+        "0": 782,
+        "1": 111,
+        "2": 57119,
+        "3": 16992
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "YLKQ22",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/YLKQ22/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/YLKQ22.npz",
+      "num_points": 98395,
+      "num_positive": 76435,
+      "positive_ratio": 0.7768179277402307,
+      "orig_label_counts": {
+        "0": 1060,
+        "1": 284,
+        "2": 76435,
+        "3": 20616
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "YMR8FU",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/YMR8FU/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/YMR8FU.npz",
+      "num_points": 33219,
+      "num_positive": 22518,
+      "positive_ratio": 0.6778650772148469,
+      "orig_label_counts": {
+        "0": 1183,
+        "1": 96,
+        "2": 22518,
+        "3": 9422
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "Z2GASU",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/Z2GASU/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/Z2GASU.npz",
+      "num_points": 111740,
+      "num_positive": 83672,
+      "positive_ratio": 0.748809736889207,
+      "orig_label_counts": {
+        "0": 1174,
+        "1": 341,
+        "2": 83672,
+        "3": 26553
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "Z3JARL",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/Z3JARL/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/Z3JARL.npz",
+      "num_points": 87544,
+      "num_positive": 67838,
+      "positive_ratio": 0.7749017636845472,
+      "orig_label_counts": {
+        "0": 1016,
+        "1": 191,
+        "2": 67838,
+        "3": 18499
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "ZTHN33",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/ZTHN33/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/ZTHN33.npz",
+      "num_points": 171557,
+      "num_positive": 136212,
+      "positive_ratio": 0.793975180260788,
+      "orig_label_counts": {
+        "0": 3214,
+        "1": 309,
+        "2": 136212,
+        "3": 31822
+      },
+      "skipped_existing": true
+    },
+    {
+      "sample": "ZY5M4P",
+      "label_file": "openpoints/dataset/ZPVehicles/Fence_truck/ZY5M4P/labeled_3D.txt",
+      "output": "openpoints/dataset/ZPVehiclesBucketBinary/samples/ZY5M4P.npz",
+      "num_points": 136229,
+      "num_positive": 111324,
+      "positive_ratio": 0.8171828318493125,
+      "orig_label_counts": {
+        "0": 3056,
+        "1": 233,
+        "2": 111324,
+        "3": 21616
+      },
+      "skipped_existing": true
+    }
+  ]
+}

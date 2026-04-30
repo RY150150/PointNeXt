@@ -1,0 +1,3 @@
+length=6092
+width=2017
+height=2276

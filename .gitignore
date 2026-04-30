@@ -9,6 +9,25 @@ slurm*
 dcgm/
 .DS_Store
 
+# Training checkpoints and model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated experiment artifacts
+log/
+logs/
+outputs/
+*.log
+
+# Native extension build artifacts
+*.o
+*.so
+*.egg
+openpoints/cpp/**/build/
+openpoints/cpp/**/dist/
+
 # Byte-compiled / optimized / DLL files
 .idea/
 __pycache__/
@@ -140,10 +159,6 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
-<<<<<<< HEAD
-=======
-
 # Configuration from Wayne Mai
 wayne*
 semantic_kitti/shapenet/
->>>>>>> 3121fefbc3691185d8132fd86100353f2aa32a71
