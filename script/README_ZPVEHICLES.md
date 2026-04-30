@@ -61,33 +61,17 @@ Purpose:
 - compare GT and predicted labels in XY/XZ/YZ views
 - write per-sample images and `summary.csv`
 
-## 5. Evaluate Ours Cuboids
+## 5. Visualize Ours Raw Samples
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 python script/evaluate_ours_cuboid_from_segmentation.py \
-  --cfg cfgs/zpvehicles/pointnext-s.yaml \
-  --checkpoint your_checkpoint.pth \
-  --sample all
+python script/visualize_oursvehicles_plain.py --sample all
 ```
 
 Purpose:
 
-- run the ZP-trained segmentation model on Ours point clouds
-- fit a predicted cuboid from predicted bucket points
-- compare predicted corners with manual `*_pickcuboid.txt` corners
-
-## 6. Preview Ours Cuboid-Based Labels
-
-```bash
-python script/visualize_oursvehicles_confident_pseudolabels.py --sample all
-```
-
-Purpose:
-
-- visualize conservative cuboid-derived labels for Ours
-- inspect data quality only
-
-This script is not part of ZP training.
+- visualize raw Ours point clouds
+- draw only the manual cuboid annotation
+- write per-sample images and `summary.csv`
 
 ## Original PointNeXt Shell Scripts
 

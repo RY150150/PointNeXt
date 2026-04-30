@@ -15,7 +15,7 @@ BaseSeg
 └── SegHead
 ```
 
-The project-specific work is limited to dataset conversion, ZP binary segmentation configs, visualization, metric export, and Ours cuboid evaluation.
+The project-specific work is limited to dataset conversion, ZP binary segmentation configs, visualization, metric export, and Ours raw-data visualization.
 
 ## Main Entry Points
 
@@ -44,8 +44,7 @@ script/
   convert_zpvehicles_to_binary.py
   split_zpvehicles_binary.py
   visualize_binary_predictions.py
-  evaluate_ours_cuboid_from_segmentation.py
-  visualize_oursvehicles_confident_pseudolabels.py
+  visualize_oursvehicles_plain.py
 ```
 
 ## Data Directories
@@ -73,7 +72,7 @@ splits/test.txt
 openpoints/dataset/OursVehicles
 ```
 
-Raw Ours samples with cuboid corner annotations. Ours is used for zero-shot geometry evaluation, not for training.
+Raw Ours samples with cuboid corner annotations. Ours is not used for ZP training.
 
 ## Output Directories
 
@@ -96,10 +95,10 @@ output/seed42_pointnext_zp_test_predictions/
 ZP test prediction visualization for the current seed-42 baseline.
 
 ```text
-output/ours_cuboid_from_segmentation/
+output/oursvehicles_plain_visualization/
 ```
 
-Ours zero-shot cuboid comparison outputs.
+Raw Ours point cloud visualizations with manual cuboids.
 
 ## Original Framework Areas
 

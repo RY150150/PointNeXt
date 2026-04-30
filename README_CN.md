@@ -30,14 +30,13 @@ script/split_zpvehicles_binary.py
 script/visualize_binary_predictions.py
 ```
 
-### Ours 几何评估脚本
+### Ours 原始数据可视化脚本
 
 ```text
-script/evaluate_ours_cuboid_from_segmentation.py
-script/visualize_oursvehicles_confident_pseudolabels.py
+script/visualize_oursvehicles_plain.py
 ```
 
-其中 `evaluate_ours_cuboid_from_segmentation.py` 用于零样本跨域几何评估：模型只在 ZP 上训练，直接预测 Ours 点云中的车斗点，再拟合八角点并与 Ours 人工八角点比较。
+该脚本只用于查看 Ours 原始点云和人工八角框，不参与训练。
 
 ### 数据集读取器
 
@@ -284,7 +283,7 @@ summary.csv
 
 ---
 
-## 8. Ours 零样本几何评估
+## 8. Ours 原始数据可视化
 
 Ours 原始数据目录：
 
@@ -292,49 +291,25 @@ Ours 原始数据目录：
 openpoints/dataset/OursVehicles
 ```
 
-Ours 不参与训练或微调，只用于测试几何泛化。流程是：
-
-```text
-ZP 训练好的分割模型
--> 预测 Ours 点云中的车斗点
--> 拟合三维有向包围盒
--> 输出预测 8 个角点
--> 与 Ours 的 *_pickcuboid.txt 人工八角点比较
-```
+Ours 不参与 ZP 训练。当前只保留原始点云和人工八角框可视化。
 
 运行命令：
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 python script/evaluate_ours_cuboid_from_segmentation.py \
-  --cfg cfgs/zpvehicles/pointnext-s.yaml \
-  --checkpoint 你的checkpoint路径 \
-  --sample all
+python script/visualize_oursvehicles_plain.py --sample all
 ```
 
 输出目录：
 
 ```text
-output/ours_cuboid_from_segmentation
+output/oursvehicles_plain_visualization
 ```
 
 主要文件：
 
 ```text
 summary.csv
-*_pred_corners.txt
-*_manual_corners_ordered.txt
-*_cuboid_compare.png
-*_metrics.json
-```
-
-常用指标：
-
-```text
-corner_mean_error
-center_error
-size_mae
-axis_mean_angle_deg
-obb_iou_mc
+*_plain.png
 ```
 
 ---
@@ -374,6 +349,5 @@ output/seed42_pointnext_zp_test_predictions
 
 ```text
 PointNeXt-S 在 ZP 车斗/非车斗二分类分割上表现稳定。
-Ours 数据没有逐点语义标注，因此更适合作为零样本跨域几何评估数据。
-Ours 的人工八角点只用于测试阶段计算几何误差，不参与 ZP 训练。
+Ours 数据当前只保留原始点云和人工八角框可视化，不参与 ZP 训练。
 ```
